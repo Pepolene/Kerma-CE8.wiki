@@ -30,6 +30,7 @@ définit quelle technique est utiliser)
 -N°Photographie
 
 # Faune 
+-N° inventaire
 -Type de faune
 -NMI
 -Position
@@ -42,6 +43,7 @@ définit quelle technique est utiliser)
 -Photographie
 
 # Parure
+-N° inventaire
 -objet 
 -Nombre 
 -Localisation 
@@ -56,6 +58,7 @@ définit quelle technique est utiliser)
 -N°photographie 
 
 # Céramique 
+-N° inventaire
 -objet 
 -Nombre 
 -Localisation 
@@ -70,6 +73,7 @@ définit quelle technique est utiliser)
 -N°photographie 
 
 # Alliage métallique 
+-N° inventaire
 -objet 
 -Nombre 
 -Localisation 
@@ -84,6 +88,7 @@ définit quelle technique est utiliser)
 -N°photographie #Textille et cuir 
 
 # Divers 
+-N° inventaire
 -objet 
 -Nombre 
 -Localisation 
