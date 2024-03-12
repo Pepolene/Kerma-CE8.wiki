@@ -108,3 +108,5 @@ définit quelle technique est utiliser)
 -armes
 -service 
 -rites
+
+# relation des objets 
