@@ -2,3 +2,21 @@
 
 Ce projet consiste à récolter et rassembler dans un même dossier les informations qu’ont mises aux jours les archéologues dans les sépultures du secteur 8 de la nécropole de Kerma. Les données sont constituées d’informations sur l’anthropologie, la faune, la parure, les alliages cuivreux, le textile, la céramique et des objets divers. Ces informations seront rassemblées dans une synthèse générale des 30 tombes fouillées par le professeur Honegger entre 2015-1017 et sur les 8 tombes fouillés par Bonnet en 1983.
 
+
+# 1. Introduction: problématique, objectifs et méthodes 
+
+# 2. L'histoire de la Nécropole de Kerma 
+
+# 3. Les fouilles du secteur 8 : historique, documentation et études préliminaires 
+
+# 4. Études antérieurs sur les tombes 
+
+# 5. Construction d'un catalogues des tombes 
+
+# 6. Analyse des rites funéraires 
+
+# 7. Comparaisons 
+
+# 8. Conclusion
+
+# 9. Catalogue 
