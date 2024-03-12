@@ -102,11 +102,15 @@ définit quelle technique est utiliser)
 -N°dessins 
 -N°photographie 
 
-## Fonction/rites funéraires
+# Fonction/rites funéraires
 -ostentatoire
 -décoration 
 -armes
 -service 
 -rites
 
-# relation des objets 
+# Relation des objets 
+
+-Dans chaque tombes se trouvent de la céramique, de la faune, des individus, du textile, des objets en alliage métallique, et des objets divers. 
+-Chaque objets a une fonction dans le rite funéraire 
+-dans une tombe il peut y avoir plus d'un individu
