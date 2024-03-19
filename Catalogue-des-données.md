@@ -34,8 +34,10 @@ Type de faune
 -Dessins
 -Photographie
 
-# Parure
-## Définition : c'est du mobilier funéraire a bute décoratif qui accompagne les individus dans les tombes. 
+
+# Mobilier
+##  Parure
+###  Définition : c'est du mobilier funéraire a bute décoratif qui accompagne les individus dans les tombes. 
 -N° inventaire
 -objet 
 -Nombre 
@@ -47,8 +49,8 @@ Type de faune
 -N° dessins 
 -N° photographie 
 
-# Céramique 
-## Définition : objet fait d'argile, il peut prendre plusieurs formes, et peut présenter des décors. 
+##  Céramique 
+###  Définition : objet fait d'argile, il peut prendre plusieurs formes, et peut présenter des décors. 
 -N° inventaire
 -objet 
 -Nombre 
@@ -60,8 +62,8 @@ Type de faune
 -N° dessins 
 -N° photographie 
 
-# Alliage métallique 
-## Définition : les individus peuvent être accompagnés d'objet en métal, qui peuvent prendre des formes différentes et peut être décoré. 
+##  Alliage métallique 
+###  Définition : les individus peuvent être accompagnés d'objet en métal, qui peuvent prendre des formes différentes et peut être décoré. 
 -N° inventaire
 -objet 
 -Nombre 
@@ -73,8 +75,8 @@ Type de faune
 -N° dessins 
 -N° photographie 
 
-#Textile et cuir 
-## Définition : des traces de textile ou de cuir peuvent être présent dans certaine tombe du a des bonnes conditions de conservation. 
+## Textile et cuir 
+### Définition : des traces de textile ou de cuir peuvent être présent dans certaine tombe du a des bonnes conditions de conservation. 
 -N° inventaire
 -objet 
 -Nombre 
@@ -86,8 +88,8 @@ Type de faune
 -N°dessins 
 -N°photographie 
 
-# Divers 
-## Définition : ces objets sont classée en divers du a la faible quantité de ces objets pressent dans les tombes du secteur 8. 
+## Divers 
+### Définition : ces objets sont classée en divers du a la faible quantité de ces objets pressent dans les tombes du secteur 8. 
 -N° inventaire
 -objet 
 -Nombre 
@@ -99,8 +101,8 @@ Type de faune
 -N° dessins 
 -N° photographie 
 
-# Fonction de l'objet 
-## Définition : chaque élément retrouvé dans les tombes a des fonctions dans la constitution du rite funéraire  
+## Fonction de l'objet 
+### Définition : chaque élément retrouvé dans les tombes a des fonctions dans la constitution du rite funéraire  
 -ostentatoire
 -armes
 -service 
