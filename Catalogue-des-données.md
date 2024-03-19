@@ -2,12 +2,6 @@
 - N°
 -Coordonnée
 -Structure tombe
-	-sommet: 
-	-base: 
-	-profondeur: 
-	-Dimension: 
-	-État: 
-	-sédiments: 
 -surface 
 -description général 
  
@@ -17,13 +11,8 @@
 -Position
 -Orientation
 -Conservation
--Détermination de l’âge de l’individu (
-définit quelle technique est utiliser)
-	-Maturation
-	-Classe d’âge
-	-Précision
+-Détermination de l’âge de l’individu
 -Détermination du sexe
-	- Étude métrique/mobilier
 -Pathologie
 -Individue supplémentaire
 -N°Dessins
@@ -48,9 +37,6 @@ définit quelle technique est utiliser)
 -Nombre 
 -Localisation 
 -conservation 
--Matériaux
--couleurs
--décors
 -dimension 
 -description objet 
 -datation
@@ -63,9 +49,6 @@ définit quelle technique est utiliser)
 -Nombre 
 -Localisation 
 -conservation 
--Matériaux
--couleurs
--décors
 -dimension  
 -description objet 
 -datation
@@ -78,9 +61,6 @@ définit quelle technique est utiliser)
 -Nombre 
 -Localisation 
 -conservation 
--Matériaux
--couleurs
--décors
 -dimension 
 -description objet 
 -datation
@@ -93,9 +73,6 @@ définit quelle technique est utiliser)
 -Nombre 
 -Localisation 
 -conservation 
--Matériaux
--couleurs
--décors
 -dimension 
 -description objet 
 -datation
@@ -104,7 +81,6 @@ définit quelle technique est utiliser)
 
 # Fonction/rites funéraires
 -ostentatoire
--décoration 
 -armes
 -service 
 -rites
