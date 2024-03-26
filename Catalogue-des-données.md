@@ -50,7 +50,7 @@ Type de faune
 -N° photographie 
 
 ##  Céramique 
-###  Définition : objet fait d'argile, il peut prendre plusieurs formes, et peut présenter des décors. 
+###  Définition : objet fait d'argile, il peut prendre plusieurs formes, et peut présenter des décors qui permet de donner une datation relative a ce derniers. 
 -N° inventaire
 -objet 
 -Nombre 
