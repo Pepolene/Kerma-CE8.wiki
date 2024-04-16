@@ -5,6 +5,7 @@
 * Structure tombe
 * surface 
 * description générale 
+* définition 
  
 # Anthropologie 
  
@@ -19,6 +20,7 @@
 * individue supplémentaire
 * N° Dessins
 * N° photographie
+* définition 
 
 # Faune 
  
@@ -33,6 +35,7 @@
 * Pathologie
 * Dessins
 * Photographie
+* définition 
 
 
 # Mobilier
@@ -48,6 +51,7 @@
 * datation
 * N° dessins 
 * N° photographie 
+* définition 
 
 ##  Céramique 
 
@@ -60,7 +64,8 @@
 * description objet 
 * datation
 * N° dessins 
-* N° photographie 
+* N° photographie
+* définition  
 
 ##  Alliage métallique 
  
@@ -73,7 +78,8 @@
 * description objet 
 * datation
 * N° dessins 
-* N° photographie 
+* N° photographie
+* définition  
 
 ## Textile et cuir 
 
@@ -86,7 +92,8 @@
 * description objet 
 * datation
 * N°dessins 
-* N°photographie 
+* N°photographie
+* définition  
 
 ## Divers 
 
@@ -99,7 +106,8 @@
 * description objet 
 * datation
 * N° dessins 
-* N° photographie 
+* N° photographie
+* définition  
 
 ## Fonction de l'objet 
  
@@ -107,6 +115,7 @@
 * armes
 * service 
 * rites
+* définition 
 
 # Relation des objets 
 
