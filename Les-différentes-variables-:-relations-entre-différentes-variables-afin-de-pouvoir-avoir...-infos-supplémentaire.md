@@ -1,5 +1,5 @@
-### Faunes : type, 
+### Faunes : type, sexe biologique, détermination de l'âge, NMI
 ### Objets métalliques : 
 ### Céramique : 
-### Anthropologique : sexe biologique
+### Anthropologique : sexe biologique, détermination de l'âge 
 
