@@ -22,5 +22,6 @@ Ce lien mène vers le modèle conceptuel de mon dossier
 Ce lien mène vers la première ébauche de mon plan 
 * [[Plan de mon dossier|[Plan d'approche de mon sujet](https://github.com/Pepolene/Kerma-CE8/wiki/Plan-d'approche-de-mon-sujet)]]
 
-* [[
+Ce lien mène vers la problématique que j'ai élaborer pour mon dossier 
+* [[La problématique|[Problématique](https://github.com/Pepolene/Kerma-CE8/wiki/Probl%C3%A9matique)
 
