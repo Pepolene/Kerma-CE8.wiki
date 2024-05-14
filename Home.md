@@ -16,7 +16,7 @@ Ce lien mène vers l'explication de la composition des modèle Excel sous forme 
 * [[[Les dossiers Excel sous forme de CSV](https://github.com/Pepolene/Kerma-CE8/wiki/Les-dossiers-Excel-sous-forme-de-CSV)]]
 
 Ce lien mène vers le modèle conceptuel de mon dossier 
-* [[[Modèle conceptuel](https://github.com/Pepolene/Kerma-CE8/wiki/Mod%C3%A8le-conceptuel)]]
+* [[[model conceptuel](https://github.com/Pepolene/Kerma-CE8/tree/main/model%20conceptuel%20)]]
 
 
 Ce lien mène vers la première ébauche de mon plan 
