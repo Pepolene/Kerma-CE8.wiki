@@ -7,7 +7,7 @@ Ce lien mène vers le catalogues des données du modèle conceptuel
 * [[[Catalogue des données](https://github.com/Pepolene/Kerma-CE8/wiki/Catalogue-des-donn%C3%A9es)]]
 
 Ce lien mène vers les définitions des différents données du modèle conceptuel 
-* [[[Définitions](https://github.com/Pepolene/Kerma-CE8/wiki/D%C3%A9finitions-:)]]
+* [[[Définitions](https://github.com/Pepolene/Kerma-CE8/wiki/D%C3%A9finitions)]]
 
 Ce lien mène vers les différentes variables du modèle conceptuel 
 * [[[Les différentes variables : relations e](https://github.com/Pepolene/Kerma-CE8/wiki/Les-diff%C3%A9rentes-variables-:-relations-entre-diff%C3%A9rentes-variables)]]
