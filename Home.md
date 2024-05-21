@@ -4,7 +4,7 @@ Ce projet consiste à récolter et rassembler dans un même dossier les informat
 
 
 Ce lien mène vers le catalogue des données du modèle conceptuel 
-* [[[Catalogue des données](https://github.com/Pepolene/Kerma-CE8/wiki/Catalogue-des-donn%C3%A9es)]]
+* [Catalogue des données](https://github.com/Pepolene/Kerma-CE8/wiki/Catalogue-des-donn%C3%A9es)
 
 Ce lien mène vers les définitions des différentes données du modèle conceptuel 
 * [[[Définitions](https://github.com/Pepolene/Kerma-CE8/wiki/D%C3%A9finitions)]]
