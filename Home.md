@@ -7,21 +7,21 @@ Ce lien mène vers le catalogue des données du modèle conceptuel
 * [Catalogue des données](https://github.com/Pepolene/Kerma-CE8/wiki/Catalogue-des-donn%C3%A9es)
 
 Ce lien mène vers les définitions des différentes données du modèle conceptuel 
-* [[[Définitions](https://github.com/Pepolene/Kerma-CE8/wiki/D%C3%A9finitions)]]
+* [Définitions](https://github.com/Pepolene/Kerma-CE8/wiki/D%C3%A9finitions)
 
 Ce lien mène vers les différentes variables du modèle conceptuel 
-* [[[Les différentes variables : relations e](https://github.com/Pepolene/Kerma-CE8/wiki/Les-diff%C3%A9rentes-variables-:-relations-entre-diff%C3%A9rentes-variables)]]
+* [Les différentes variables : relations e](https://github.com/Pepolene/Kerma-CE8/wiki/Les-diff%C3%A9rentes-variables-:-relations-entre-diff%C3%A9rentes-variables)
 
 Ce lien mène vers l'explication de la composition des modèles Excel sous forme de CSV
-* [[Les dossiers Excel sous forme de CSV](https://github.com/Pepolene/Kerma-CE8/wiki/Les-dossiers-Excel-sous-forme-de-CSV)]
+* [Les dossiers Excel sous forme de CSV](https://github.com/Pepolene/Kerma-CE8/wiki/Les-dossiers-Excel-sous-forme-de-CSV)
 
 Ce lien mène vers le modèle conceptuel de mon dossier 
-* [[modèle conceptuel](https://github.com/Pepolene/Kerma-CE8/tree/main/model%20conceptuel%20)]
+* [modèle conceptuel](https://github.com/Pepolene/Kerma-CE8/tree/main/model%20conceptuel%20)
 
 
 Ce lien mène vers la première ébauche de mon plan 
-* [[Plan d'approche de mon sujet](https://github.com/Pepolene/Kerma-CE8/wiki/Plan-d'approche-de-mon-sujet)]]
+* [Plan d'approche de mon sujet](https://github.com/Pepolene/Kerma-CE8/wiki/Plan-d'approche-de-mon-sujet)
 
 Ce lien mène vers la problématique que j'ai élaborée pour mon dossier 
-* [[[Problématique](https://github.com/Pepolene/Kerma-CE8/wiki/Probl%C3%A9matique)]]
+* [Problématique](https://github.com/Pepolene/Kerma-CE8/wiki/Probl%C3%A9matique)
 
