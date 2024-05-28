@@ -2,6 +2,8 @@
 
 Ce projet consiste à récolter et rassembler dans un même dossier les informations qu’ont mises aux jours les archéologues dans les sépultures des secteurs 11, 12 et 25 de la nécropole de Kerma. Les données sont constituées d’informations sur l’anthropologie, la faune, la parure, les alliages cuivreux, le textile, la céramique et des objets divers. Ces informations seront rassemblées dans une synthèse générale des 34 tombes fouillées par Charles Bonnet dans les années 1980.
 
+Ce lien mène vers les informations concernant la base de donnée sur lequel je me base 
+* [Base de donnée](https://github.com/Pepolene/Kerma-CE8/wiki/Base-de-donn%C3%A9e)
 
 Ce lien mène vers la problématique que j'ai élaborée pour mon dossier 
 * [Problématique](https://github.com/Pepolene/Kerma-CE8/wiki/Probl%C3%A9matique)
