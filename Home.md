@@ -13,7 +13,7 @@ Ce lien mène vers les différentes variables du modèle conceptuel
 * [Les différentes variables : relations e](https://github.com/Pepolene/Kerma-CE8/wiki/Les-diff%C3%A9rentes-variables-:-relations-entre-diff%C3%A9rentes-variables)
 
 Ce lien mène vers le modèle conceptuel de mon dossier 
-* [model conceptuel 2.drawio.png](https://github.com/Pepolene/Kerma-CE8/blob/main/model%20conceptuel%202.drawio.png)
+* 
 
 Ce lien mène vers la première ébauche de mon plan 
 * [Plan d'approche de mon sujet](https://github.com/Pepolene/Kerma-CE8/wiki/Plan-d'approche-de-mon-sujet)
