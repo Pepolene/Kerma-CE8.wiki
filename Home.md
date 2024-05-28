@@ -23,7 +23,7 @@ Ce lien mène vers les définitions des différentes données du modèle concept
 Ce lien mène vers les différentes variables du modèle conceptuel 
 * [Les différentes variables : relations e](https://github.com/Pepolene/Kerma-CE8/wiki/Les-diff%C3%A9rentes-variables-:-relations-entre-diff%C3%A9rentes-variables)
 
-Ce lien mène vers une bibliographie indicative 
+Ce lien mène vers une bibliographie indicative pour aborder mon mémoire 
 * [Bibliographie indicative](https://github.com/Pepolene/Kerma-CE8/wiki/Bibliographie-indicative)
 
 
